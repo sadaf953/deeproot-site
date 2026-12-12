@@ -2,62 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deeprootsystems.in/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/solarflow/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/solar-crm-lite/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/gem-seller-crm/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/complyroot/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/stayroot/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/products/wedding-hall-manager/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/websites/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/services/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/work/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/pricing/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/about/</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://deeprootsystems.in/contact/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://deeprootsystems.in/tools/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
   </url>
 </urlset>
