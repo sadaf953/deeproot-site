@@ -8,3 +8,7 @@ Public copy of the built website deeprootsystems.in. The source stays private in
   git push -u origin main
   Then on GitHub: Settings > Pages > Source "Deploy from a branch", branch `main`, folder `/ (root)`; Custom domain `deeprootsystems.in`; tick Enforce HTTPS once offered.
 - To update later: run `npm run build` in the source repo, copy `dist/` here, commit, push.
+
+## brief/ (added 2026-12-13)
+`brief/index.html` is the Round 1 client questions form for the medical-stays lead (source: the airbon project). It is
+not in the source repo, so **keep `brief/` when you copy a new `dist/` here.** It has `noindex` and is not in the sitemap.
